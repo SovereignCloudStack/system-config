@@ -21,7 +21,7 @@ configMapGenerator:
 images:
   - name: "git-sync"
     newName: "registry.k8s.io/git-sync/git-sync"
-    newTag: "v4.6.0@sha256:228a26d5f55ac5ae9c51635812570ba0073e0b1e0bd8fc3a653a0523b918c092"
+    newTag: "v4.8.1@sha256:6eabb33faf08810811756f364a8e2ec9a3a2622363352e469f7bef78cc2294f5"
 
 labels:
   - includeSelectors: true

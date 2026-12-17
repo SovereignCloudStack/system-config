@@ -31,6 +31,7 @@ spec:
             - --link=current
             - --root=/git
             - --one-time
+            - --git-config-add=safe.directory:/git
           env:
             - name: "GITSYNC_REPO"
               valueFrom:
@@ -113,6 +114,7 @@ spec:
             - --period=60s
             - --link=current
             - --root=/git
+            - --git-config-add=safe.directory:/git
           env:
             - name: "GITSYNC_REPO"
               valueFrom:
